@@ -1,0 +1,8 @@
+setcpm(53)
+samples({
+ soso1: 'samples/soso/soso1.wav',
+ soso2: 'samples/soso/soso2.wav',
+ soso3: 'samples/soso/soso3.wav', 
+ soso4: 'samples/soso/soso4.wav',
+ }, 'https://raw.githubusercontent.com/csxblackmusic/strudel/main/');
+s("soso2").slice(8,"0 2 4 7").slow(4)
